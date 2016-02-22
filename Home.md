@@ -1,1 +1,5 @@
-Welcome to the bananarocket_ruby wiki!
+[Spécifications](Spécifications)
+
+[Priorité des tâches](Priorité-des-tâches)
+
+[Milestones](https://github.com/HE-Arc/trip_planner/milestones)
