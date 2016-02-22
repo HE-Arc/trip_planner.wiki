@@ -4,12 +4,11 @@
  - Coordonnées GPS
  - Nom de l'endroit
  - Date/Heure
-
-### Priorité moyenne
-- Système d'étape V2 (CRUD)
  - Remarque
  - Photos
  - Note
+
+### Priorité moyenne
 - Système d'utilisateur (Inscription, Connexion, Déconnexion)
 - Suivre un voyage et en recevoir des notifications
 - Système de fiche d'un endroit
