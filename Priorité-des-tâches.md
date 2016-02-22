@@ -14,7 +14,7 @@
 - Système de fiche d'un endroit
  - Type d'endroit
  - Informations générales
- - Commentaires liés à l'endroit
+ - Messages d'étapes
 
 ### Priorité basse
 - Système de Statistiques
