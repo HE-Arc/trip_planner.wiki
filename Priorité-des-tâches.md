@@ -1,6 +1,6 @@
 ### Priorité haute
 - Système de voyage (CRUD)
-- Système d'étape V1 (CRUD)
+- Système d'étape (CRUD)
  - Coordonnées GPS
  - Nom de l'endroit
  - Date/Heure
