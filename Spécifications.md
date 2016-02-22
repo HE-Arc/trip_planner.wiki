@@ -27,5 +27,8 @@
 * Voir les statistiques des villes / pays les plus populaires
 
 ### Blog 
-* Article de Blog posté par un utilisateur (Contenu, Lieux concernés, Date de postage, ...)
+* Article de Blog posté par un utilisateur
+ * Contenu
+ * Lieux concernés
+ * Date de postage
 * TAG de lieu dans le contenu du blog pour lier à la page de visualisation de l'endroit.
