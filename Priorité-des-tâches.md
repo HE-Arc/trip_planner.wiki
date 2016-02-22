@@ -11,10 +11,7 @@
 ### Priorité moyenne
 - Système d'utilisateur (Inscription, Connexion, Déconnexion)
 - Suivre un voyage et en recevoir des notifications
-- Système de fiche d'un endroit
- - Type d'endroit
- - Informations générales
- - Messages d'étapes
+- Typage des endroits
 
 ### Priorité basse
 - Système de Statistiques
@@ -22,3 +19,7 @@
  - Contenu
  - Lieux concernés
  - Date de postage
+- Système de fiche d'un endroit
+ - Type d'endroit
+ - Liste des messages d'étapes
+ - Description de l'endroit
