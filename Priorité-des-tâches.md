@@ -21,5 +21,5 @@
  - Date de postage
 - Système de fiche d'un endroit
  - Type d'endroit
- - Liste des messages d'étapes
+ - Liste des étapes de voyage à cet endroit
  - Description de l'endroit
