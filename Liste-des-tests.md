@@ -7,13 +7,14 @@
 - [x] Appartient à un seul voyage (obligatoire)
 
 ### Controller
-[ ] **Show**
+-[ ] **Show**
+
 
 **Create**
 
 - Validation : Création du "stage" et redirection vers la méthode show du voyage contenant le "stage"
-	- [ ] Utilisateur connecté + Propre voyage (fonctionnel)
-	- [ ] Utilisateur non connecté (refusé)
+	- [x] Utilisateur connecté (fonctionnel)
+	- [x] Utilisateur non connecté (refusé)
 
 **Edit**
 
