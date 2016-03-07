@@ -45,7 +45,7 @@
 - [x] Objet entièrement rempli 
 - [x] Possède une liste d'étapes 
 - [x] Appartient à un seul utilisateur
-- [ ] Association "Titre de voyage+Utilisateur" (techniquement unique) créé deux fois
+- [x] Association "Titre de voyage+Utilisateur" (techniquement unique) créé deux fois
 
 ### Controller
 - [x] Show
