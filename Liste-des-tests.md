@@ -7,7 +7,7 @@
 - [x] Appartient à un seul voyage (obligatoire)
 
 ### Controller
--[ ] **Show**
+- [ ] **Show**
 
 
 **Create**
@@ -48,21 +48,21 @@
 - [ ] Association "Titre de voyage+Utilisateur" (techniquement unique) créé deux fois
 
 ### Controller
-- [ ] Show
+- [x] Show
 
 
 **Create**
 
 - Validation : Nouveau voyage créé, redirection vers la méthode show du nouveau voyage
-	- [ ] Utilisateur connecté + Propre voyage (fonctionnel)
-	- [ ] Utilisateur non connecté (refusé)
+	- [x] Utilisateur connecté + Propre voyage (fonctionnel)
+	- [x] Utilisateur non connecté (refusé)
 
 **Edit**
 
 - Validation : Modification au voyage apporté, redirection vers la méthode show du voyage
-	- [ ] Utilisateur connecté + Propre voyage (fonctionnel)
-	- [ ] Utilisateur connecté + Voyage de quelqu'un d'autre (refusé)
-	- [ ] Utilisateur non connecté (refusé)
+	- [x] Utilisateur connecté + Propre voyage (fonctionnel)
+	- [x] Utilisateur connecté + Voyage de quelqu'un d'autre (refusé)
+	- [x] Utilisateur non connecté (refusé)
 
 **Remove**
 
