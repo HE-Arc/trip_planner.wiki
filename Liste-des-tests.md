@@ -9,11 +9,11 @@
 ### Controller
 - [ ] Show
 - Create
-Validation : Création du "stage" et redirection vers la méthode show du voyage contenant le "stage"
+  Validation : Création du "stage" et redirection vers la méthode show du voyage contenant le "stage"
 	- [ ] Utilisateur connecté + Propre voyage (fonctionnel)
 	- [ ] Utilisateur non connecté (refusé)
 - Edit
-Validation : Vérification des modifications apportées et redirection vers la méthode show du voyage contenant le "stage"
+  Validation : Vérification des modifications apportées et redirection vers la méthode show du voyage contenant le "stage"
 	- [ ] Utilisateur connecté + Propre voyage (fonctionnel)
 	- [ ] Utilisateur connecté + Voyage de quelqu'un d'autre (refusé)
 	- [ ] Utilisateur non connecté (refusé)
