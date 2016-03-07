@@ -48,12 +48,13 @@
 
 ### Controller
 - [ ] Show
+
+
 **Create**
 
 - Validation : Nouveau voyage créé, redirection vers la méthode show du nouveau voyage
 	- [ ] Utilisateur connecté + Propre voyage (fonctionnel)
 	- [ ] Utilisateur non connecté (refusé)
-
 
 **Edit**
 
