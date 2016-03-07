@@ -54,6 +54,7 @@
 	- [ ] Utilisateur connecté + Propre voyage (fonctionnel)
 	- [ ] Utilisateur non connecté (refusé)
 
+
 **Edit**
 
 - Validation : Modification au voyage apporté, redirection vers la méthode show du voyage
