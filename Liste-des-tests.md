@@ -7,18 +7,24 @@
 - [x] Appartient à un seul voyage (obligatoire)
 
 ### Controller
-- [ ] Show
-- Create
-  Validation : Création du "stage" et redirection vers la méthode show du voyage contenant le "stage"
+[ ] **Show**
+
+**Create**
+
+- Validation : Création du "stage" et redirection vers la méthode show du voyage contenant le "stage"
 	- [ ] Utilisateur connecté + Propre voyage (fonctionnel)
 	- [ ] Utilisateur non connecté (refusé)
-- Edit
-  Validation : Vérification des modifications apportées et redirection vers la méthode show du voyage contenant le "stage"
+
+**Edit**
+
+- Validation : Vérification des modifications apportées et redirection vers la méthode show du voyage contenant le "stage"
 	- [ ] Utilisateur connecté + Propre voyage (fonctionnel)
 	- [ ] Utilisateur connecté + Voyage de quelqu'un d'autre (refusé)
 	- [ ] Utilisateur non connecté (refusé)
-- Remove
-Validation : Vérification de la suppression et redirection vers la méthode show du voyage contenant le "stage"
+
+**Remove**
+
+- Validation : Vérification de la suppression et redirection vers la méthode show du voyage contenant le "stage"
 	- [ ] Utilisateur connecté + Propre voyage (fonctionnel)
 	- [ ] Utilisateur connecté + Voyage de quelqu'un d'autre (refusé)
 	- [ ] Utilisateur non connecté (refusé)
@@ -42,17 +48,22 @@ Validation : Vérification de la suppression et redirection vers la méthode sho
 
 ### Controller
 - [ ] Show
-- Create
-Validation : Nouveau voyage créé, redirection vers la méthode show du nouveau voyage
+**Create**
+
+- Validation : Nouveau voyage créé, redirection vers la méthode show du nouveau voyage
 	- [ ] Utilisateur connecté + Propre voyage (fonctionnel)
 	- [ ] Utilisateur non connecté (refusé)
-- Edit
-Validation : Modification au voyage apporté, redirection vers la méthode show du voyage
+
+**Edit**
+
+- Validation : Modification au voyage apporté, redirection vers la méthode show du voyage
 	- [ ] Utilisateur connecté + Propre voyage (fonctionnel)
 	- [ ] Utilisateur connecté + Voyage de quelqu'un d'autre (refusé)
 	- [ ] Utilisateur non connecté (refusé)
-- Remove
-Validation : Suppression du voyage, redirection vers la méthode index du contrôleur
+
+**Remove**
+
+- Validation : Suppression du voyage, redirection vers la méthode index du contrôleur
 	- [ ] Utilisateur connecté + Propre voyage (fonctionnel)
 	- [ ] Utilisateur connecté + Voyage de quelqu'un d'autre (refusé)
 	- [ ] Utilisateur non connecté (refusé)
