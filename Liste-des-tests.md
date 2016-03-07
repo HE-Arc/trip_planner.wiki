@@ -66,6 +66,6 @@
 **Remove**
 
 - Validation : Suppression du voyage, redirection vers la méthode index du contrôleur
-	- [ ] Utilisateur connecté + Propre voyage (fonctionnel)
-	- [ ] Utilisateur connecté + Voyage de quelqu'un d'autre (refusé)
-	- [ ] Utilisateur non connecté (refusé)
+	- [x] Utilisateur connecté + Propre voyage (fonctionnel)
+	- [x] Utilisateur connecté + Voyage de quelqu'un d'autre (refusé)
+	- [x] Utilisateur non connecté (refusé)
