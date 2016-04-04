@@ -9,3 +9,7 @@ Positions spatiales avec ruby on rails :
 
 Upload d'image
 * https://github.com/thoughtbot/paperclip#ruby-and-rails
+
+
+Users
+* Devise : https://github.com/plataformatec/devise
